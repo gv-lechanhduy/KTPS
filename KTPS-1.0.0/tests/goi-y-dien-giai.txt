@@ -1,0 +1,225 @@
+# Diễn giải hay gặp và cặp tài khoản đúng. Cột: hướng | diễn giải | tài khoản.
+# Hướng để trống: gõ ở Sổ PS, ghi "Nợ/Có", nhiều cách đúng cách nhau bằng dấu chấm phẩy. "thu", "chi": dòng sao kê, ghi tài khoản đối ứng.
+|Lương nhân viên bán hàng tháng 3|641/334
+|Tính lương bộ phận bán hàng|641/334
+|Tính lương bộ phận quản lý tháng 3|642/334
+|Hạch toán lương quản lý|642/334
+|Lương công nhân sản xuất tháng 3|622/334
+|Thanh toán lương tháng 2 cho nhân viên|334/11
+|Chi lương tháng 3 bằng chuyển khoản|334/112
+|Trả lương nhân viên bằng tiền mặt|334/111
+|Tạm ứng lương cho nhân viên|334/11
+|Trích BHXH phần công ty chịu|64/338
+|Trừ BHXH vào lương nhân viên|334/338
+|Nộp BHXH tháng 3|338/112
+|Nộp tiền bảo hiểm xã hội|338/112
+|Khấu trừ thuế TNCN của nhân viên|334/3335
+|Nộp thuế TNCN quý 1|3335/112
+|Nộp thuế GTGT quý 1|3331/112
+|Nộp thuế GTGT bằng chuyển khoản|3331/112
+|Nộp thuế TNDN tạm tính quý 1|3334/112
+|Nộp lệ phí môn bài|333/112
+|Nộp thuế môn bài năm 2026|333/112
+|Nộp tiền phạt chậm nộp thuế|811/11
+|Nộp phạt vi phạm hành chính về thuế|811/11
+|Phí chuyển tiền ngân hàng|642/112
+|Phí quản lý tài khoản tháng 3|642/112
+|Phí SMS banking|642/112
+|Phí thường niên thẻ ngân hàng|642/112
+|Phí internet banking|642/112
+|Lãi tiền gửi ngân hàng tháng 3|112/515
+|Ngân hàng trả lãi tiền gửi|112/515
+|Lãi nhập vốn|112/515
+|Trả lãi vay ngân hàng|635/112
+|Trả gốc vay ngân hàng|341/112
+|Vay ngân hàng ngắn hạn|112/341
+|Giải ngân khoản vay|112/341
+|Vay giám đốc bằng tiền mặt|111/3411
+|Rút tiền gửi về nhập quỹ|111/112
+|Rút tiền mặt từ ngân hàng|111/112
+|Nộp tiền mặt vào ngân hàng|112/111
+|Nộp tiền vào tài khoản|112/111
+|Chủ sở hữu góp vốn bằng chuyển khoản|112/4111
+|Góp vốn điều lệ bằng tiền mặt|111/4111
+|Thành viên góp vốn|11/4111
+|Bán hàng cho khách chưa thu tiền|131/511
+|Bán hàng thu tiền mặt|111/511
+|Bán hàng thu bằng chuyển khoản|112/511
+|Doanh thu dịch vụ quay phim|11/5113;131/5113
+|Cung cấp dịch vụ thiết kế cho khách hàng|11/5113;131/5113
+|Khách hàng thanh toán tiền hàng|11/131
+|Thu tiền khách hàng An Bình|11/131
+|Khách hàng trả nợ bằng chuyển khoản|112/131
+|Khách đặt cọc|11/131;11/3388;11/344
+|Khách hàng ứng trước tiền|11/131
+|Trả lại tiền thừa cho khách|131/11
+|Thu nợ khách hàng bằng tiền mặt|111/131
+|Mua hàng hóa nhập kho chưa trả tiền|156/331
+|Mua hàng hóa nhập kho trả tiền mặt|156/111
+|Mua hàng nhập kho|156/11;156/331
+|Mua nguyên vật liệu nhập kho|152/11;152/331
+|Mua công cụ dụng cụ nhập kho|153/11;153/331
+|Trả tiền nhà cung cấp|331/11
+|Thanh toán tiền hàng cho nhà cung cấp|331/11
+|Ứng trước tiền cho nhà cung cấp|331/11
+|Đặt cọc mua hàng cho nhà cung cấp|331/11
+|Mua máy tính cho văn phòng|2/11;2/331;153/11;153/331;642/11;642/331
+|Mua laptop cho giám đốc|2/11;2/331;153/11;153/331;642/11;642/331
+|Mua ô tô phục vụ kinh doanh 800 triệu|2113/11;2113/331
+|Mua bàn ghế văn phòng|242/11;242/331;153/11;153/331;642/11;642/331
+|Mua văn phòng phẩm|642/11;642/331
+|Mua giấy in, mực in|642/11;642/331
+|Tiền thuê văn phòng tháng 3|642/11;642/331
+|Trả trước tiền thuê nhà 6 tháng|242/11;242/331
+|Đặt cọc thuê nhà|244/11
+|Đặt cọc thuê văn phòng|244/11
+|Nhận lại tiền cọc thuê nhà|11/244
+|Tiền điện văn phòng tháng 3|642/11;642/331
+|Tiền nước|642/11;642/331
+|Cước internet|642/11;642/331
+|Cước điện thoại|642/11;642/331
+|Chi tiếp khách|642/11
+|Chi phí tiếp khách, ăn uống|642/11
+|Tiền xăng xe|64/11
+|Đổ xăng xe giao hàng|641/11
+|Phí gửi xe|642/11
+|Phí cầu đường|64/11
+|Vé máy bay đi công tác|642/11;642/331
+|Công tác phí|642/11;642/141
+|Phí vận chuyển hàng bán|641/11;641/331
+|Cước vận chuyển hàng mua về nhập kho|156/11;156/331
+|Phí ship giao hàng cho khách|641/11;641/331
+|Quảng cáo Facebook|641/11;641/331
+|Chạy quảng cáo Google|641/11;641/331
+|Hoa hồng môi giới bán hàng|641/11;641/331;641/334
+|Phí sàn Shopee|641/11;641/131;641/331
+|Phí công chứng|642/11
+|Phí dịch vụ kế toán|642/11;642/331
+|Phí tư vấn pháp lý|642/11;642/331
+|Mua phần mềm kế toán|642/11;242/11;2134/11;2135/11;242/331;642/331
+|Mua chữ ký số|242/11;642/11;242/331;642/331
+|Mua hóa đơn điện tử|242/11;642/11;242/331;642/331
+|Phí thành lập doanh nghiệp|642/11;242/11
+|Tạm ứng cho nhân viên đi công tác|141/11
+|Tạm ứng mua hàng|141/11
+|Hoàn ứng công tác phí|642/141
+|Thu lại tiền tạm ứng thừa|11/141
+|Hoàn tạm ứng bằng tiền mặt|111/141
+|Trích khấu hao TSCĐ tháng 3|64/214
+|Khấu hao tài sản cố định bộ phận bán hàng|641/214
+|Phân bổ chi phí trả trước|64/242
+|Phân bổ công cụ dụng cụ tháng 3|64/242
+|Xuất kho bán hàng, giá vốn|632/156
+|Giá vốn hàng bán|632/156
+|Xuất công cụ dụng cụ cho văn phòng|642/153;242/153
+|Xuất nguyên vật liệu cho sản xuất|621/152
+|Nhập kho thành phẩm|155/154
+|Thuê ngoài quay phim cho đơn hàng DH1|627/331;627/11;154/331
+|Thuê diễn viên cho dự án|62/33;62/11;154/33
+|Thuê thiết bị quay phim|627/331;627/11;642/11;642/331
+|Sửa chữa máy móc|627/11;642/11;627/331;642/331;641/11
+|Sửa xe ô tô|642/11;642/331;641/11
+|Bảo dưỡng ô tô|642/11;642/331;641/11
+|Mua bảo hiểm xe ô tô|242/11;642/11;242/331;642/331
+|Mua bảo hiểm sức khỏe nhân viên|642/11;642/331;334/11
+|Thưởng tết cho nhân viên|642/334;334/11;3531/11
+|Chi thưởng nhân viên|334/11;3531/11
+|Mua quà tặng khách hàng|641/11;642/11;641/331;642/331
+|Chi mua nước uống văn phòng|642/11
+|Ủng hộ quỹ từ thiện|811/11
+|Thanh lý xe ô tô|11/711;131/711
+|Thanh lý máy tính cũ thu tiền mặt|111/711
+|Tiền phạt do khách vi phạm hợp đồng|11/711
+|Bồi thường hợp đồng cho khách hàng|811/11
+|Khách hàng trả lại hàng|521/131;521/11
+|Giảm giá hàng bán cho khách|521/131;521/11;511/131
+|Chiết khấu thương mại cho khách|521/131;521/11
+|Chiết khấu thanh toán cho khách hàng|635/131;635/11
+|Trả lại hàng cho nhà cung cấp|331/15;11/15
+|Được nhà cung cấp chiết khấu thanh toán|331/515;11/515
+|Chia lợi nhuận cho chủ sở hữu|421/33;421/11
+|Chi cổ tức cho cổ đông|3388/11;421/11;332/11
+|Trích quỹ khen thưởng phúc lợi|421/353
+|Gửi tiết kiệm có kỳ hạn|128/112
+|Tất toán tiền gửi có kỳ hạn|112/128
+|Thuế nhập khẩu phải nộp|156/3333;15/3333
+|Thuế GTGT hàng nhập khẩu|133/33312
+|Mua vé xe đi công tác|642/11
+|Chi phí khách sạn công tác|642/11;642/331
+|In name card|64/11;64/331
+|Mua tên miền, hosting|64/11;242/11;64/331;242/331
+|Phí chuyển phát nhanh|64/11;64/331
+|Đóng phí công đoàn|3382/11
+|Trích kinh phí công đoàn|64/3382
+|Thu tiền cho thuê xe|11/511;131/511
+|Nhận tiền ứng trước hợp đồng dịch vụ|11/131;11/3387
+|Lắp đặt camera văn phòng|642/11;242/11;211/11;642/331;242/331;211/331
+chi|Dat coc thue van phong|244
+chi|Dat coc mua hang|331
+chi|Thanh toan HD 123|331
+chi|CONG TY AN PHU TT TIEN HANG HD 00123|331
+chi|Tra luong T3|334
+chi|Chuyen tien luong thang 3 nhan vien|334
+chi|Nop thue GTGT Q1|3331
+chi|NTDT+KB:0111+TK thu:7111 nop thue TNDN|3334
+chi|Phi chuyen tien|642
+chi|Thu phi quan ly tai khoan|642
+chi|Phi BSMS|642
+chi|Rut tien mat|111
+chi|Rut sec tien mat nhap quy|111
+chi|Tra goc khoan vay|341
+chi|Thu no goc vay|341
+chi|Thu lai vay|635
+chi|Tien dien thang 3 EVN|642
+chi|Tien internet FPT|642
+chi|Tam ung cong tac|141
+chi|Hoan tien coc cho khach|3388;344;131
+chi|Hoan tien cho khach hang|131
+chi|Tra tien giam doc cho cong ty muon|341;3388
+chi|Mua van phong pham|642
+chi|Facebook ads|641
+chi|Nop BHXH T3|338
+thu|Khach hang thanh toan hop dong|131
+thu|CONG TY AN PHU TT TIEN HANG HD 00123|131
+thu|Thanh toan HD 123|131
+thu|Dat coc hop dong quay phim|131;3388;344
+thu|Khach coc 50% hop dong|131;3388;344
+thu|Tam ung hop dong dot 1|131
+thu|Lai tien gui|515
+thu|Tra lai tien gui|515
+thu|Interest payment|515
+thu|Nop tien mat vao tai khoan|111
+thu|Gop von|4111
+thu|Giai ngan khoan vay|341
+thu|Hoan tam ung|141
+thu|NCC hoan tien hang|331
+thu|Hoan thue GTGT|133
+thu|Giam doc cho cong ty muon tien|341;3388
+thu|Thu tien ban hang|511;131
+thu|Tien thue nha khach tra|131;511
+thu|Hoan tien coc thue nha|244
+thu|Bao hiem boi thuong xe|711;1388
+thu|Tien quay phim su kien|131;511
+chi|Thanh toan tien thue van phong thang 3|642
+chi|Salary payment March|334
+chi|Fee charge|642
+chi|VNPT cuoc thang 3|642
+chi|Nop NSNN|333
+chi|Thue xe di tinh|642
+chi|Mua may anh Sony|2;156;642
+chi|Thanh toan cho Tran Van B|331
+thu|Chuyen tien|131
+thu|Tran Van B chuyen khoan|131
+thu|Nhan gop von dieu le|4111
+|BHXH 17,5% công ty – Lê Văn Cường T01/2026|6421/3383
+|BHYT 3% công ty – Lê Văn Cường T01/2026|6421/3384
+|BHTN 1% công ty – Lê Văn Cường T01/2026|6421/3386
+|BHYT 1,5% trừ lương – Lê Văn Cường T01/2026|334/3384
+|LUONG NHAN SU LE VAN CUONG THANG 1 2026|334/112
+|Tiền chậm đóng BHXH, BHYT, BHTN|811/3383
+|Công tác phí: tiền lưu trú ngày 24/01/2026|642/11
+|Hoàn tiền nhân viên đã ứng trước: vệ sinh camera|642/11;627/11
+|An Bình trả tiền cài đặt phần mềm (chờ hóa đơn bán)|11/131
+|Trả lại tiền chuyển khoản nhầm ngày 27/03/2026|3388/11
+|Trả trước An Bình chương trình đào tạo (chưa có hóa đơn)|331/11
+|Dịch vụ viễn thông VNPT, hóa đơn 1K26TKA số 46530|6427/331
